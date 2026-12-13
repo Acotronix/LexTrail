@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LexTrail — Every word opens a new trail",
+  "version": "0.1.0",
+  "description": "A friendly vocabulary and knowledge exploration companion.",
+  "action": {
+    "default_title": "Open LexTrail",
+    "default_popup": "index.html"
+  },
+  "permissions": [],
+  "options_page": "index.html"
+}
